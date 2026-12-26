@@ -39,46 +39,46 @@
   ],
   "videos": [
     {
+      "id": "RoXBhc37_OY",
+      "title": "Welcome to the Cox Family Shop!",
+      "publishedAt": "2026-12-25T13:00:04Z",
+      "duration": "PT33M54S",
+      "viewCount": "11936"
+    },
+    {
       "id": "yjBwK8jeLWU",
       "title": "Natie is making her way in the shop!!!",
       "publishedAt": "2026-12-18T13:00:11Z",
       "duration": "PT32M52S",
-      "viewCount": "28357"
+      "viewCount": "28799"
     },
     {
       "id": "Mz0m4KveZWI",
       "title": "Let's get to workin' on EVERYTHING!!!",
       "publishedAt": "2026-12-11T13:00:27Z",
       "duration": "PT25M54S",
-      "viewCount": "17984"
+      "viewCount": "18039"
     },
     {
       "id": "cZHnsjHhmdA",
       "title": "The World's LARGEST V8 Wood Splitter!!!",
       "publishedAt": "2026-12-04T13:00:17Z",
       "duration": "PT17M50S",
-      "viewCount": "26468"
+      "viewCount": "26483"
     },
     {
       "id": "gy-TzWRthKA",
       "title": "The WOOD SPLITTER is back?!? 🧐🤨🫢",
       "publishedAt": "2026-11-27T13:00:23Z",
       "duration": "PT23M45S",
-      "viewCount": "27120"
+      "viewCount": "27145"
     },
     {
       "id": "Iw0fVzBB-sc",
       "title": "What are we gonna do with him??? 🧐",
       "publishedAt": "2026-11-20T13:00:01Z",
       "duration": "PT24M58S",
-      "viewCount": "23909"
-    },
-    {
-      "id": "CIWnTX1VnbE",
-      "title": "Recap with the COX FAMILY!",
-      "publishedAt": "2026-11-15T09:31:27Z",
-      "duration": "PT29M50S",
-      "viewCount": "8235"
+      "viewCount": "23925"
     }
   ],
   "gear": [
@@ -149,8 +149,8 @@
   ],
   "stats": {
     "subscriberCount": "68900",
-    "videoCount": "305",
-    "viewCount": "7965362",
-    "updatedAt": "2026-12-25T06:08:57Z"
+    "videoCount": "306",
+    "viewCount": "7974712",
+    "updatedAt": "2026-12-26T06:07:43Z"
   }
 }
